@@ -27,9 +27,9 @@ I work at the intersection of cybersecurity, AI safety, and trustworthy AI. My b
 
 ## Projects
 
-### LLM red-teaming evaluation harness — in development
+### [llm-redteam-eval](https://github.com/jaduah/llm-redteam-eval) — LLM red-teaming evaluation harness
 
-A harness for systematically evaluating large language models through red-teaming. This project is currently in development; details and results will be shared here once it has been built and reviewed. No results are claimed yet.
+An LLM red-teaming and safety evaluation harness with rubric-based scoring for jailbreak, prompt injection, hallucination, refusal calibration, and PII leakage tests. Includes a sample test suite, example report and results, and automated tests.
 
 ## Connect
 
